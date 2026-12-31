@@ -34,6 +34,9 @@
 | **[openkangal](https://github.com/openkangal/openkangal)** | The program: window, solvers, documents, and the same commands for scripts and AI agents. Written in Rust |
 | **[openkangal-plugins](https://github.com/openkangal/openkangal-plugins)** | Tools for one trade: wing sections, spur gears, laser-cut boxes, cutting lists and more |
 
+**Do you use an AI assistant?** Tell it what you need, and it draws, checks and computes it in OpenKangal:
+[how to connect it, and three requests to copy](https://github.com/openkangal/openkangal/blob/main/docs/guide/assistant.md).
+
 ## What you can check yourself
 
 - **53 problems with known answers** are solved by the program and [listed with their errors](https://github.com/openkangal/openkangal/blob/main/docs/verification.md).
