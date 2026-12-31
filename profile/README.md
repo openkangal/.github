@@ -13,6 +13,7 @@ The name comes from the kangal, the shepherd dog of Anatolia: strong, calm and r
 | | |
 |---|---|
 | **Get it** | [Windows, Linux and browser packages](https://github.com/openkangal/openkangal/releases/latest) |
+| **Add to it** | [Plugins](https://github.com/openkangal/openkangal-plugins): wing sections, gears, laser-cut boxes, cutting lists and more |
 | **Learn it** | [Guide](https://github.com/openkangal/openkangal/blob/main/docs/guide/README.md), beginning with [your first part in ten minutes](https://github.com/openkangal/openkangal/blob/main/docs/guide/start.md) |
 | **Read before you rely on it** | [Known faults](https://github.com/openkangal/openkangal/blob/main/docs/KNOWN-FAULTS.md) and [how to judge a result](https://github.com/openkangal/openkangal/blob/main/docs/guide/trust.md) |
 | **Ask or tell** | [Discussions](https://github.com/openkangal/openkangal/discussions) and [issues](https://github.com/openkangal/openkangal/issues) |
