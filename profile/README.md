@@ -34,10 +34,28 @@
 | **[openkangal](https://github.com/openkangal/openkangal)** | The program: window, solvers, documents, and the same commands for scripts and AI agents. Written in Rust |
 | **[openkangal-plugins](https://github.com/openkangal/openkangal-plugins)** | Tools for one trade: wing sections, spur gears, laser-cut boxes, cutting lists and more |
 
-## Good to know
+## What you can check yourself
 
-- **It is young.** 0.1.1 is the first release. It does a great deal, and some of it goes wrong: read the [known faults](https://github.com/openkangal/openkangal/blob/main/docs/KNOWN-FAULTS.md) and [how to judge a result](https://github.com/openkangal/openkangal/blob/main/docs/guide/trust.md) before you rely on one.
-- **Something went wrong, or you miss something?** [Tell us](https://github.com/openkangal/openkangal/issues/new/choose). Questions and ideas are welcome in the [discussions](https://github.com/openkangal/openkangal/discussions).
+- **53 problems with known answers** are solved by the program and [listed with their errors](https://github.com/openkangal/openkangal/blob/main/docs/verification.md).
+- **What goes wrong is written down,** wrong numbers first, with a way round each: [known faults](https://github.com/openkangal/openkangal/blob/main/docs/KNOWN-FAULTS.md).
+- **Our own core:** the geometry kernel, the constraint solver and the solvers for analysis are open to read, in Rust, under the AGPL.
+- **11 plugins** show how the program is extended, each with its own checks.
+
+## What comes next
+
+Repairs of what people report come first. Then fewer refused shapes, more speed on large products, and more problems with
+known answers. [The roadmap](https://github.com/openkangal/openkangal/blob/main/docs/ROADMAP.md)
+
+## Who makes it, and how to help
+
+OpenKangal is made by [Abdullah Çelebi](https://github.com/abcmakine). It is free and stays open source for everybody.
+
+- **Try it and tell us.** A [report](https://github.com/openkangal/openkangal/issues/new/choose) of what went wrong helps most.
+  Questions and ideas are welcome in the [discussions](https://github.com/openkangal/openkangal/discussions).
 - **Take part:** [how to contribute](https://github.com/openkangal/openkangal/blob/main/CONTRIBUTING.md).
+- **Support it.** Sponsoring is being set up. It will pay for test computers with Linux and macOS, the signing of the programs, the
+  website, and time to work on OpenKangal.
+
+> 0.1.1 is the first release, an early version. Read [how to judge a result](https://github.com/openkangal/openkangal/blob/main/docs/guide/trust.md) before you rely on one.
 
 <sub>The name comes from the kangal, the shepherd dog of Anatolia: strong, calm and reliable.</sub>
