@@ -22,9 +22,19 @@
   <a href="https://openkangal.com">Website</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/openkangal/openkangal">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/openkangal/openkangal/main/assets/showcase/gearbox.png">
+    <img src="https://raw.githubusercontent.com/openkangal/openkangal/main/assets/showcase/gearbox.webp" alt="An 8-speed gearbox is designed in OpenKangal, step by step" width="760">
+  </picture></a>
+  <br>
+  <sub>An 8-speed gearbox, built step by step in OpenKangal. Sped up.</sub>
+</p>
+
 | Design | Compute | Improve |
 |:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/design.png" alt="A compressor cut open" width="205"> | <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/compute.png" alt="A bearing bracket in vibration" width="205"> | <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/improve.png" alt="A design graph that changes a thickness" width="205"> |
+| <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/design.png" alt="A small jet engine cut open, a design study" width="205"> | <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/compute.png" alt="A bearing bracket in vibration" width="205"> | <img src="https://raw.githubusercontent.com/openkangal/.github/main/profile/improve.png" alt="A design graph that changes a thickness" width="205"> |
 | Parts, surfaces, sheet metal, assemblies and drawings | Strength, vibration, heat, flow, sound and more | A graph changes the design and computes again |
 
 ## Where things are
